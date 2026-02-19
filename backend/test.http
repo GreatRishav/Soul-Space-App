@@ -1,0 +1,8 @@
+### Test Login Route
+POST http://localhost:5001/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "test_dev",
+  "password": "password123"
+}
